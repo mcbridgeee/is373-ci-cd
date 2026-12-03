@@ -2,9 +2,8 @@ name: Deployed image security
 
 # Rescans the release that is actually live, because new CVEs appear after
 # publication. Same pinned scanner and policy as CI (docs/security.md).
+# Manual only since the course ended; the daily schedule was turned off.
 on:
-  schedule:
-    - cron: '17 7 * * *'
   workflow_dispatch:
 
 permissions:
