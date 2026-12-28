@@ -67,7 +67,7 @@ services:
       wud.trigger.include: docker.production
 
   wud:
-    image: getwud/wud:9.2.1@sha256:12e46c33da641687b2123617b917e11039bab2f7a2099dffed68a9631f3116b5
+    image: getwud/wud:9.11.0@sha256:8712a77abef7b5df8098b9f13d97da2fe2c162b9140369e7d5f1f53bafeb8539
     ports:
       - "127.0.0.1:8091:3000"
     env_file:
